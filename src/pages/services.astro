@@ -58,11 +58,11 @@ const services = [
 ---
 
 <Layout
-  title="Services | Wekunene IT — Web Design, Cloud & IT Support"
+  title="Services | Wekunene IT"
   description="Explore Wekunene IT's web design, .co.za domain & cloud setup, and practical IT support services for South African businesses."
 >
   <!-- Page Header -->
-  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+  <section class="bg-light-grid bg-grid-md border-b border-charcoal/10 py-16 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-4">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
@@ -82,11 +82,11 @@ const services = [
 
   <!-- Detailed Service Breakdown -->
   <section class="py-16 sm:py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="mx-auto max-w-7xl space-y-6 px-4 sm:space-y-8 sm:px-6 lg:px-8">
       {services.map((service) => (
-        <div
+        <article
           id={service.id}
-          class="scroll-mt-28 bg-white rounded-3xl p-8 sm:p-10 lg:p-12 border border-charcoal/10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
+          class="surface-card scroll-mt-28 grid grid-cols-1 items-start gap-8 rounded-[1.5rem] p-6 sm:p-9 lg:grid-cols-12 lg:p-11"
         >
           <div class="lg:col-span-6 space-y-4">
             <span class="text-xs font-mono font-bold tracking-widest uppercase text-cyanbrand">
@@ -120,7 +120,7 @@ const services = [
             </div>
           </div>
 
-          <div class="lg:col-span-6 bg-cream/80 rounded-2xl p-6 sm:p-8 border border-charcoal/10">
+          <div class="lg:col-span-6 rounded-2xl border border-charcoal/10 bg-cream/90 p-6 sm:p-8">
             <h3 class="text-xs font-extrabold tracking-widest uppercase text-charcoal/70 mb-4">
               WHAT'S INCLUDED
             </h3>
@@ -135,7 +135,7 @@ const services = [
               ))}
             </ul>
           </div>
-        </div>
+        </article>
       ))}
     </div>
   </section>
@@ -143,7 +143,7 @@ const services = [
   <!-- Request a Custom Quote Form (Web3Forms Ready) -->
   <section
     id="quote-form"
-    class="scroll-mt-24 py-16 sm:py-24 blueprint-surface text-white border-t border-white/10"
+    class="scroll-mt-24 border-t border-white/10 py-16 text-white blueprint-surface sm:py-24"
   >
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
@@ -163,7 +163,7 @@ const services = [
       <form
         action="https://api.web3forms.com/submit"
         method="POST"
-        class="bg-navy-card border border-white/15 rounded-3xl p-8 sm:p-10 space-y-6 shadow-2xl"
+        class="space-y-6 rounded-[1.5rem] border border-white/15 bg-navy-card p-5 shadow-[0_28px_70px_rgba(0,0,0,0.22)] sm:p-8 lg:p-10"
       >
         <!-- Replace with your Web3Forms Public Access Key -->
         <input
@@ -229,10 +229,11 @@ const services = [
             </label>
             <input
               type="email"
-              id="knkosi812@gmail.com"
+              id="email"
               name="email"
+              autocomplete="email"
               placeholder="you@yourbusiness.co.za"
-              class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyanbrand-bright text-sm"
+              class="w-full rounded-xl border border-white/15 bg-navy px-4 py-3.5 text-sm text-white placeholder-slate-500 transition-colors focus:border-cyanbrand-bright focus:outline-none focus:ring-2 focus:ring-cyanbrand-bright/25"
             />
           </div>
 
