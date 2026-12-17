@@ -1,0 +1,110 @@
+---
+import Layout from "../layouts/Layout.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+
+const steps = [
+  {
+    step: "01",
+    title: "Discovery & WhatsApp Chat",
+    duration: "Day 1",
+    description:
+      "We start with a straightforward conversation on WhatsApp or a quick call. You tell us what your business does, who your customers are, your budget, and your timeline—in plain language, with zero tech jargon.",
+    outcome:
+      "Clear scope, confirmed package, and simple checklist of what we need from you.",
+  },
+  {
+    step: "02",
+    title: "Structure & Design Preview",
+    duration: "Days 2–3",
+    description:
+      "Before writing full production code, we map out your page structure, headlines, calls-to-action, and brand colours so you can see exactly how your customers will experience your site.",
+    outcome: "Approved layout preview tailored to your brand identity.",
+  },
+  {
+    step: "03",
+    title: "Fast, Clean Development",
+    duration: "Days 3–6",
+    description:
+      "We build your website using modern, lightweight web standards. Every page is mobile-responsive, tuned for fast loading on South African mobile networks, and wired up with WhatsApp chat buttons and local SEO.",
+    outcome: "A working staging link you can test directly on your phone.",
+  },
+  {
+    step: "04",
+    title: "Launch, Domain & Handover",
+    duration: "Go-Live & Beyond",
+    description:
+      "We connect your .co.za or .com domain, enable SSL security, test every contact form and WhatsApp link, and take your site live. Afterward, we stay on standby for updates, backups, and ongoing support.",
+    outcome: "Live, secure website plus reliable post-launch support.",
+  },
+];
+---
+
+<Layout
+  title="Our Process | Wekunene IT — How We Work"
+  description="Discover Wekunene IT's simple 4-step workflow from your first WhatsApp chat to launching a fast, reliable business website."
+>
+  <!-- Header -->
+  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
+          HOW WE WORK
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-charcoal">
+          A clear, step-by-step path from idea to launch.
+        </h1>
+        <p class="text-lg text-charcoal/80 leading-relaxed">
+          You never have to wonder what happens next. Our 4-step process keeps
+          things transparent, fast, and stress-free from day one.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step-by-Step Visual Timeline -->
+  <section class="py-16 sm:py-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative space-y-10 before:hidden md:before:block before:absolute before:left-8 before:top-4 before:bottom-4 before:w-0.5 before:bg-charcoal/15">
+        {steps.map((item) => (
+          <div class="relative flex flex-col md:flex-row gap-6 md:gap-10 items-start">
+            <!-- Number Badge -->
+            <div class="relative z-10 w-16 h-16 rounded-2xl bg-navy text-white border-4 border-cream shadow-md flex flex-col items-center justify-center flex-shrink-0">
+              <span class="text-[10px] font-bold tracking-widest text-cyanbrand-bright">
+                STEP
+              </span>
+              <span class="text-lg font-extrabold leading-none">
+                {item.step}
+              </span>
+            </div>
+
+            <!-- Content Card -->
+            <div class="flex-grow bg-white rounded-3xl p-7 sm:p-9 border border-charcoal/10 shadow-sm space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-extrabold text-charcoal">
+                  {item.step}. {item.title}
+                </h2>
+                <span class="px-3 py-1 rounded-full bg-cream text-xs font-bold text-cyanbrand border border-charcoal/10">
+                  {item.duration}
+                </span>
+              </div>
+
+              <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+                {item.description}
+              </p>
+
+              <div class="pt-3 border-t border-charcoal/10 flex items-start gap-2.5 text-sm">
+                <span class="font-extrabold text-accent">Outcome:</span>
+                <span class="text-charcoal/90 font-medium">{item.outcome}</span>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <WhatsAppCTA
+    heading="Ready to take Step 01?"
+    subtext="Start with a quick, no-obligation WhatsApp chat on 065 198 1467 and let's talk about your goals."
+  />
+</Layout>

@@ -1,0 +1,156 @@
+---
+import Layout from "../layouts/Layout.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+
+const values = [
+  {
+    title: "Plain-Language Guidance",
+    description:
+      "We never hide behind confusing technical buzzwords. We explain your options clearly so you can make confident decisions for your business.",
+  },
+  {
+    title: "Transparent ZAR Pricing",
+    description:
+      "Honest, upfront pricing in South African Rand—whether you choose a once-off build or a low monthly support plan.",
+  },
+  {
+    title: "Fast, Practical Performance",
+    description:
+      "We build lean, mobile-first systems that load fast on real-world connections and make it easy for customers to reach you.",
+  },
+  {
+    title: "Long-Term Community Reliability",
+    description:
+      "Our reputation comes from showing up, keeping promises, and supporting local businesses long after launch day.",
+  },
+];
+---
+
+<Layout
+  title="About Us | Wekunene IT — Rooted in Community Service Since 2014"
+  description="Learn the story of Wekunene IT: rooted in community service since 2014 as Wekunene Projects, with our dedicated IT branch launched in December 2026."
+>
+  <!-- Hero Story Header -->
+  <section class="bg-light-grid bg-grid-md py-16 sm:py-24 border-b border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
+            OUR STORY
+          </span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-charcoal leading-tight">
+            Built on a decade of community trust. Focused on practical digital
+            growth.
+          </h1>
+          <p class="text-lg text-charcoal/80 leading-relaxed">
+            Wekunene IT wasn’t built overnight. Our commitment to dependable
+            service began over twelve years ago on the ground in local
+            communities—helping people and small enterprises solve everyday
+            problems with honesty and care.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="blueprint-surface rounded-3xl p-8 text-white border border-navy-border shadow-xl space-y-6">
+            <div class="bg-white/95 rounded-2xl p-4 inline-flex items-center gap-3">
+              <img
+                src="/logo.png"
+                alt="Wekunene IT"
+                class="h-10 w-auto object-contain"
+              />
+              <span class="text-xl font-extrabold text-charcoal">
+                Wekunene <span class="text-cyanbrand">IT</span>
+              </span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <p class="text-xs font-bold tracking-widest uppercase text-cyanbrand-bright">
+                  2014 · THE FOUNDATION
+                </p>
+                <p class="text-base font-bold text-white mt-1">
+                  Wekunene Projects
+                </p>
+                <p class="text-sm text-slate-300 mt-1">
+                  Established as a community-focused services business rooted in
+                  trust, accessibility, and dependable everyday support.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/5 border border-accent/40">
+                <p class="text-xs font-bold tracking-widest uppercase text-accent">
+                  DECEMBER 2026 · DIGITAL EXPANSION
+                </p>
+                <p class="text-base font-bold text-white mt-1">
+                  Wekunene IT Launches
+                </p>
+                <p class="text-sm text-slate-300 mt-1">
+                  Launched as a dedicated technology branch to equip South
+                  African small businesses, startups, and community
+                  organizations with modern websites, cloud tools, and IT
+                  support.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Story Section -->
+  <section class="py-16 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-charcoal/85 text-base sm:text-lg leading-relaxed">
+      <h2 class="text-3xl font-extrabold text-charcoal tracking-tight">
+        Why we launched Wekunene IT
+      </h2>
+      <p>
+        Across South Africa, thousands of hard-working sole traders, family
+        businesses, and community initiatives rely on word-of-mouth and
+        scattered social media posts because traditional web agencies feel
+        overly expensive or unnecessarily complicated.
+      </p>
+      <p>
+        Drawing on the service ethic cultivated since{" "}
+        <strong>2014 through Wekunene Projects</strong>, we launched{" "}
+        <strong>Wekunene IT in December 2026</strong> to bridge that gap. Our
+        goal is simple: give local businesses the same fast, trustworthy digital
+        presence as larger companies—without bloated retainers or confusing
+        jargon.
+      </p>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section class="py-16 sm:py-20 bg-white border-y border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12 space-y-3">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
+          WHAT GUIDES US
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-charcoal">
+          Our Core Values
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {values.map((val, idx) => (
+          <div class="rounded-3xl p-8 bg-cream/70 border border-charcoal/10 space-y-3">
+            <span class="text-xs font-mono font-bold text-cyanbrand">
+              0{idx + 1}
+            </span>
+            <h3 class="text-xl font-extrabold text-charcoal">{val.title}</h3>
+            <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+              {val.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <WhatsAppCTA
+    heading="Let’s build something reliable together."
+    subtext="Reach out on WhatsApp at 065 198 1467 to chat directly with the Wekunene IT team."
+  />
+</Layout>

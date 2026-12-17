@@ -1,0 +1,307 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const services = [
+  {
+    id: "web-design",
+    code: "SERVICE 01",
+    title: "Web Design & Development",
+    tagline:
+      "Fast, mobile-ready websites engineered to turn local searches into real inquiries.",
+    description:
+      "Whether you need a crisp 3-page brochure site or a full business showcase, we build lightweight websites that load quickly even on mobile data and make it effortless for customers to reach you.",
+    deliverables: [
+      "Static & dynamic business websites tailored to your brand",
+      "Mobile-first responsive layouts tested across Android & iOS",
+      "Direct WhatsApp chat buttons with pre-filled customer messages",
+      "Embedded Google Maps & Google Business Profile alignment",
+      "On-page local SEO setup so nearby clients can find you",
+    ],
+    whatsappMsg:
+      "Hi Wekunene IT, I would like a quote for Web Design & Development.",
+  },
+  {
+    id: "cloud-domains",
+    code: "SERVICE 02",
+    title: "Cloud & Domain Setup",
+    tagline: "Own your digital address and look credible in every inbox.",
+    description:
+      "Stop sending business quotes from a free personal email address. We handle the technical behind-the-scenes setup so your domain, SSL security, and company email work seamlessly.",
+    deliverables: [
+      "Custom .co.za and .com domain registration & renewal management",
+      "Cloudflare DNS configuration, SSL certificates & DDoS protection",
+      "High-speed static and cloud hosting deployment",
+      "Professional business email setup (e.g. info@yourbusiness.co.za)",
+      "Smooth migrations from slow or outdated hosting providers",
+    ],
+    whatsappMsg:
+      "Hi Wekunene IT, I need help with Cloud & Domain Setup (.co.za / email).",
+  },
+  {
+    id: "it-support",
+    code: "SERVICE 03",
+    title: "IT Support & Consulting",
+    tagline:
+      "Dependable everyday tech guidance for sole traders, startups & community organizations.",
+    description:
+      "Technology should never slow down your daily operations. We act as your practical tech partner—helping you choose the right tools, keep your site updated, and solve technical issues fast.",
+    deliverables: [
+      "Plain-language technology consulting and digital workflow planning",
+      "Regular website maintenance, security checks & off-site backups",
+      "Ongoing text, photo, and price list updates for your website",
+      "System & productivity tool setup for small teams and NPOs",
+      "Priority WhatsApp and remote support on 065 198 1467",
+    ],
+    whatsappMsg: "Hi Wekunene IT, I am looking for IT Support & Consulting.",
+  },
+];
+---
+
+<Layout
+  title="Services | Wekunene IT — Web Design, Cloud & IT Support"
+  description="Explore Wekunene IT's web design, .co.za domain & cloud setup, and practical IT support services for South African businesses."
+>
+  <!-- Page Header -->
+  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
+          OUR SERVICES
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-charcoal">
+          Clear, dependable digital services built around your business.
+        </h1>
+        <p class="text-lg text-charcoal/80 leading-relaxed">
+          From launching your first <span class="font-semibold"> .co.za </span>{" "}
+          website to managing cloud hosting and ongoing updates, everything we
+          build is practical, fast, and easy to manage.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Service Breakdown -->
+  <section class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      {services.map((service) => (
+        <div
+          id={service.id}
+          class="scroll-mt-28 bg-white rounded-3xl p-8 sm:p-10 lg:p-12 border border-charcoal/10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
+        >
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-xs font-mono font-bold tracking-widest uppercase text-cyanbrand">
+              {service.code}
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-charcoal">
+              {service.title}
+            </h2>
+            <p class="text-base font-semibold text-charcoal/90">
+              {service.tagline}
+            </p>
+            <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+              {service.description}
+            </p>
+            <div class="pt-3 flex flex-wrap gap-3">
+              <a
+                href={`https://wa.me/27651981467?text=${encodeURIComponent(service.whatsappMsg)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent hover:bg-accent-hover text-white font-bold text-sm transition-colors"
+              >
+                <span>Inquire on WhatsApp</span>
+                <span>↗</span>
+              </a>
+              <a
+                href="#quote-form"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-charcoal/20 hover:bg-cream text-charcoal font-bold text-sm transition-colors"
+              >
+                Request Custom Quote
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-cream/80 rounded-2xl p-6 sm:p-8 border border-charcoal/10">
+            <h3 class="text-xs font-extrabold tracking-widest uppercase text-charcoal/70 mb-4">
+              WHAT'S INCLUDED
+            </h3>
+            <ul class="space-y-3.5">
+              {service.deliverables.map((item) => (
+                <li class="flex items-start gap-3 text-sm sm:text-base text-charcoal/90">
+                  <span class="mt-1 w-5 h-5 rounded-full bg-cyanbrand/15 text-cyanbrand flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                    ✓
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Request a Custom Quote Form (Web3Forms Ready) -->
+  <section
+    id="quote-form"
+    class="scroll-mt-24 py-16 sm:py-24 blueprint-surface text-white border-t border-white/10"
+  >
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-cyanbrand-bright">
+          CUSTOM PROJECT QUOTE
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+          Tell us what you need built.
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base">
+          Fill in the form below or message us directly on WhatsApp at{" "}
+          <strong class="text-white">065 198 1467</strong>. We respond within
+          one business day.
+        </p>
+      </div>
+
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        class="bg-navy-card border border-white/15 rounded-3xl p-8 sm:p-10 space-y-6 shadow-2xl"
+      >
+        <!-- Replace with your Web3Forms Public Access Key -->
+        <input
+          type="hidden"
+          name="access_key"
+          value="9d44a6eb-23e6-46e1-80eb-6068990b9166"
+        />
+        <input
+          type="hidden"
+          name="subject"
+          value="New Quote Request — Wekunene IT"
+        />
+        <input
+          type="checkbox"
+          name="botcheck"
+          class="hidden"
+          style="display: none;"
+        />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label
+              for="name"
+              class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2"
+            >
+              Your Name
+            </label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="e.g. Thabo Mokoena"
+              class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyanbrand-bright text-sm"
+            />
+          </div>
+
+          <div>
+            <label
+              for="phone"
+              class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2"
+            >
+              Phone / WhatsApp Number
+            </label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              required
+              placeholder="e.g. 072 123 4567"
+              class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyanbrand-bright text-sm"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label
+              for="email"
+              class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2"
+            >
+              Email Address
+            </label>
+            <input
+              type="email"
+              id="knkosi812@gmail.com"
+              name="email"
+              placeholder="you@yourbusiness.co.za"
+              class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyanbrand-bright text-sm"
+            />
+          </div>
+
+          <div>
+            <label
+              for="service"
+              class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2"
+            >
+              Service Needed
+            </label>
+            <select
+              id="service"
+              name="service"
+              required
+              class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white focus:outline-none focus:border-cyanbrand-bright text-sm"
+            >
+              <option value="Starter Website (R2,000)">
+                Starter Website (R2,000)
+              </option>
+              <option value="Business Website (R5,000)">
+                Business Website (R5,000)
+              </option>
+              <option value="Website & Support Subscription (From R250/mo)">
+                Website & Support Subscription (From R250/mo)
+              </option>
+              <option value="Cloud & Domain Setup">
+                Cloud & Domain Setup (.co.za / Email)
+              </option>
+              <option value="IT Support & Custom System">
+                IT Support / Custom Project
+              </option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label
+            for="message"
+            class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2"
+          >
+            Project Details
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Tell us a bit about your business, pages you need, or any deadlines..."
+            class="w-full px-4 py-3.5 rounded-xl bg-navy border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyanbrand-bright text-sm"
+          ></textarea>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <button
+            type="submit"
+            class="w-full sm:w-auto px-8 py-4 rounded-xl bg-accent hover:bg-accent-hover text-white font-bold text-sm shadow-lg shadow-accent/20 transition-all"
+          >
+            Send Quote Request
+          </button>
+          <a
+            href="https://wa.me/27651981467?text=Hi%20Wekunene%20IT%2C%20I%27d%20like%20to%20request%20a%20custom%20quote."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-semibold text-cyanbrand-bright hover:text-white transition-colors"
+          >
+            Or message us directly on WhatsApp ↗
+          </a>
+        </div>
+      </form>
+    </div>
+  </section>
+</Layout>

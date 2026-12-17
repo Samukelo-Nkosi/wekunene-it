@@ -1,0 +1,222 @@
+---
+import Layout from "../layouts/Layout.astro";
+import WhatsAppCTA from "../components/WhatsAppCTA.astro";
+
+const categories = [
+  "All",
+  "Web Design",
+  "Community Platforms",
+  "Business Systems",
+];
+
+const projects = [
+  {
+    title: "Emdeni Community Hub",
+    category: "Community Platforms",
+    summary:
+      "A lightweight, mobile-first local directory and community noticeboard connecting residents with verified neighbourhood services, youth programs, and local events.",
+    tech: ["Astro", "Tailwind CSS", "WhatsApp Directory", "Low-Data Optimized"],
+    highlights: [
+      "Loads in under 1 second on 3G/4G mobile connections",
+      "One-tap WhatsApp contact cards for local service providers",
+      "Simple announcement updates managed without complex dashboards",
+    ],
+  },
+  {
+    title: "Local Gas & Delivery Ordering Web App",
+    category: "Business Systems",
+    summary:
+      "A streamlined cylinder refill and home delivery ordering interface allowing customers to select bottle sizes, share delivery pins, and send structured orders straight to WhatsApp.",
+    tech: ["Web App", "WhatsApp Order Flow", "Location Pinning", "Mobile UI"],
+    highlights: [
+      "Eliminated messy back-and-forth phone calls for dispatchers",
+      "Automatic ZAR pricing calculation for 9kg, 19kg & 48kg cylinders",
+      "Built for repeat residential and spaza/restaurant customers",
+    ],
+  },
+  {
+    title: "Small Business Starter Website",
+    category: "Web Design",
+    summary:
+      "A crisp 3-page showcase for a Gauteng electrical and plumbing contractor looking to build credibility and capture local Google searches.",
+    tech: ["Responsive Design", "Local SEO", "Google Maps", "Contact Form"],
+    highlights: [
+      "Clear service breakdown with emergency callout WhatsApp button",
+      "Embedded service-area map and customer trust badges",
+      "Delivered from initial chat to live domain in 4 business days",
+    ],
+  },
+  {
+    title: "Cloud & Domain Migration",
+    category: "Business Systems",
+    summary:
+      "End-to-end .co.za domain registration, Cloudflare DNS hardening, and branded company email rollout for a growing logistics & supply business.",
+    tech: [".co.za Domain", "Cloudflare DNS", "Business Email", "SSL Security"],
+    highlights: [
+      "Zero-downtime transition from legacy hosting to fast cloud edge",
+      "Configured SPF, DKIM & DMARC so client quotes never land in spam",
+      "Ongoing monthly monitoring and backup protection",
+    ],
+  },
+];
+---
+
+<Layout
+  title="Projects | Wekunene IT — Practical Digital Builds"
+  description="Explore sample websites, community platforms, and business systems built by Wekunene IT for South African enterprises."
+>
+  <!-- Header -->
+  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
+          CAPABILITIES & SHOWCASE
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-charcoal">
+          Practical solutions built for everyday operations.
+        </h1>
+        <p class="text-lg text-charcoal/80 leading-relaxed">
+          See how we combine clean web design, WhatsApp workflows, and reliable
+          cloud infrastructure to help local businesses and communities run
+          smoothly.
+        </p>
+      </div>
+
+      <!-- Category Filter Buttons -->
+      <div
+        class="mt-10 flex flex-wrap gap-2.5"
+        role="group"
+        aria-label="Filter projects"
+      >
+        {categories.map((cat, idx) => (
+          <button
+            type="button"
+            data-filter={cat}
+            class:list={[
+              "px-5 py-2.5 rounded-xl text-sm font-bold transition-all",
+              idx === 0
+                ? "bg-navy text-white shadow-sm"
+                : "bg-white text-charcoal border border-charcoal/15 hover:border-charcoal",
+            ]}
+          >
+            {cat}
+          </button>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {projects.map((project) => (
+          <article
+            data-project-card
+            data-category={project.category}
+            class="bg-white rounded-3xl border border-charcoal/10 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <!-- Top Blueprint Banner -->
+              <div class="blueprint-surface px-7 py-6 text-white flex items-center justify-between border-b border-white/10">
+                <span class="text-xs font-bold tracking-widest uppercase text-cyanbrand-bright">
+                  {project.category}
+                </span>
+                <span class="text-xs font-mono text-slate-400">
+                  WEKUNENE BUILD
+                </span>
+              </div>
+
+              <div class="p-8 space-y-5">
+                <h2 class="text-2xl font-extrabold text-charcoal">
+                  {project.title}
+                </h2>
+                <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+                  {project.summary}
+                </p>
+
+                <ul class="space-y-2.5 pt-1">
+                  {project.highlights.map((item) => (
+                    <li class="flex items-start gap-2.5 text-sm text-charcoal/85">
+                      <span class="text-cyanbrand font-bold">✓</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div class="flex flex-wrap gap-2 pt-2">
+                  {project.tech.map((tag) => (
+                    <span class="px-3 py-1 rounded-lg bg-cream text-xs font-semibold text-charcoal border border-charcoal/10">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div class="px-8 py-5 bg-cream/60 border-t border-charcoal/10 flex items-center justify-between">
+              <a
+                href={`https://wa.me/27651981467?text=${encodeURIComponent(
+                  `Hi Wekunene IT, I saw "${project.title}" on your site and would like to build something similar.`,
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sm font-extrabold text-accent hover:text-accent-hover transition-colors"
+              >
+                <span>Build something like this</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <WhatsAppCTA
+    heading="Have an idea for your business or community?"
+    subtext="Whether it's a clean brochure site or a custom WhatsApp ordering flow, chat with us on 065 198 1467 and we'll map it out together."
+  />
+</Layout>
+
+<script>
+  const filterBtns = document.querySelectorAll("[data-filter]");
+  const cards = document.querySelectorAll("[data-project-card]");
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const selected = btn.getAttribute("data-filter");
+
+      filterBtns.forEach((b) => {
+        if (b === btn) {
+          b.classList.remove(
+            "bg-white",
+            "text-charcoal",
+            "border",
+            "border-charcoal/15",
+            "hover:border-charcoal",
+          );
+          b.classList.add("bg-navy", "text-white", "shadow-sm");
+        } else {
+          b.classList.remove("bg-navy", "text-white", "shadow-sm");
+          b.classList.add(
+            "bg-white",
+            "text-charcoal",
+            "border",
+            "border-charcoal/15",
+            "hover:border-charcoal",
+          );
+        }
+      });
+
+      cards.forEach((card) => {
+        const cat = card.getAttribute("data-category");
+        if (selected === "All" || cat === selected) {
+          card.classList.remove("hidden");
+        } else {
+          card.classList.add("hidden");
+        }
+      });
+    });
+  });
+</script>

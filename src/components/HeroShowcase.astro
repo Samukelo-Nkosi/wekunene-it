@@ -1,0 +1,223 @@
+---
+const slides = [
+  {
+    index: "01 / 03",
+    tag: "WEB PRESENCE",
+    title: "Clear, fast websites built to win local trust.",
+    summary:
+      "Mobile-first pages with instant WhatsApp inquiry buttons, Google Maps, and clean local SEO.",
+    metric: "3–7 Day Turnaround",
+    nodeLabel: "CLIENT → SITE → WHATSAPP",
+  },
+  {
+    index: "02 / 03",
+    tag: "CLOUD & DOMAINS",
+    title: "Reliable .co.za domains & professional email.",
+    summary:
+      "Full domain registration, Cloudflare DNS protection, SSL security, and fast global hosting.",
+    metric: "99.9% Uptime Setup",
+    nodeLabel: "DOMAIN → DNS → CLOUD",
+  },
+  {
+    index: "03 / 03",
+    tag: "ONGOING SUPPORT",
+    title: "Predictable monthly care without tech headaches.",
+    summary:
+      "Updates, backups, content edits, and human support from a team rooted in community service.",
+    metric: "From R250 / month",
+    nodeLabel: "MONITOR → UPDATE → GROW",
+  },
+];
+---
+
+<div class="blueprint-surface rounded-3xl p-6 sm:p-8 text-white border border-navy-border shadow-2xl relative overflow-hidden">
+  <!-- Top Header Bar -->
+  <!-- Top Header Bar -->
+  <div class="flex items-center justify-between gap-4 pb-6 border-b border-white/10">
+    <div class="flex items-center gap-3">
+      <img
+        src="/logo-light.png"
+        alt="Wekunene IT"
+        class="h-10 sm:h-12 w-auto object-contain shrink-0"
+      />
+      <span class="hidden sm:inline-block text-[11px] font-bold tracking-widest uppercase text-cyanbrand-bright border-l border-white/15 pl-3">
+        A CLEARER WAY FORWARD
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-1.5"
+      role="tablist"
+      aria-label="Showcase steps"
+    >
+      {slides.map((slide, idx) => (
+        <button
+          type="button"
+          data-tab-btn={idx}
+          class:list={[
+            "px-2.5 py-1 rounded-md text-xs font-mono font-bold transition-all",
+            idx === 0
+              ? "bg-cyanbrand-bright text-navy"
+              : "bg-white/5 text-slate-300 hover:bg-white/15",
+          ]}
+        >
+          {slide.index}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  <!-- Stylized Node-Graph SVG Line Art -->
+  <div class="my-6 relative rounded-2xl bg-navy-card/80 border border-white/10 p-5 overflow-hidden">
+    <svg
+      viewBox="0 0 420 130"
+      class="w-full h-32 text-cyanbrand-bright"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <!-- Subtle Connecting Paths -->
+      <path
+        d="M42 65 C 105 20, 145 20, 210 65 C 275 110, 315 110, 378 65"
+        stroke="currentColor"
+        stroke-opacity="0.35"
+        stroke-width="2"
+        stroke-dasharray="5 5"
+      />
+      <path d="M42 65 L 210 65 L 378 65" stroke="#0084B4" stroke-width="2" />
+      <!-- Left Node -->
+      <circle
+        cx="42"
+        cy="65"
+        r="14"
+        fill="#0B1E28"
+        stroke="#00A8E8"
+        stroke-width="2.5"
+      />
+      <circle cx="42" cy="65" r="5" fill="#F97316" />
+      <!-- Top Mid Node -->
+      <circle
+        cx="135"
+        cy="32"
+        r="9"
+        fill="#0B1E28"
+        stroke="#00A8E8"
+        stroke-width="2"
+      />
+      <circle cx="135" cy="32" r="3" fill="#00A8E8" />
+      <!-- Center Hub Node -->
+      <circle
+        cx="210"
+        cy="65"
+        r="18"
+        fill="#0B1E28"
+        stroke="#F97316"
+        stroke-width="2.5"
+      />
+      <circle cx="210" cy="65" r="6" fill="#00A8E8" />
+      <!-- Bottom Mid Node -->
+      <circle
+        cx="285"
+        cy="98"
+        r="9"
+        fill="#0B1E28"
+        stroke="#00A8E8"
+        stroke-width="2"
+      />
+      <circle cx="285" cy="98" r="3" fill="#00A8E8" />
+      <!-- Right Node -->
+      <circle
+        cx="378"
+        cy="65"
+        r="14"
+        fill="#0B1E28"
+        stroke="#00A8E8"
+        stroke-width="2.5"
+      />
+      <circle cx="378" cy="65" r="5" fill="#10B981" />
+    </svg>
+    <div class="flex items-center justify-between text-[11px] font-mono text-slate-400 pt-1">
+      <span id="showcase-node-label">{slides[0].nodeLabel}</span>
+      <span id="showcase-metric" class="text-accent font-semibold">
+        {slides[0].metric}
+      </span>
+    </div>
+  </div>
+
+  <!-- Tab Panels -->
+  <div class="min-h-[120px]">
+    {slides.map((slide, idx) => (
+      <div
+        data-tab-panel={idx}
+        class:list={[idx === 0 ? "block" : "hidden", "space-y-2.5"]}
+      >
+        <span class="inline-block text-xs font-bold tracking-wider uppercase text-accent">
+          {slide.tag}
+        </span>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white leading-snug">
+          {slide.title}
+        </h2>
+        <p class="text-sm text-slate-300 leading-relaxed">{slide.summary}</p>
+      </div>
+    ))}
+  </div>
+
+  <!-- Bottom Status Card -->
+  <a
+    href="/processes"
+    class="mt-6 flex items-center justify-between p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-colors group"
+  >
+    <div>
+      <p class="text-[11px] font-bold tracking-widest uppercase text-cyanbrand-bright">
+        TECH THAT FITS
+      </p>
+      <p class="text-sm font-semibold text-white mt-0.5">
+        Your goals set the direction.
+      </p>
+    </div>
+    <span class="w-9 h-9 rounded-xl bg-accent/20 text-accent flex items-center justify-center font-bold transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+      ↗
+    </span>
+  </a>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll("[data-tab-btn]");
+  const panels = document.querySelectorAll("[data-tab-panel]");
+  const nodeLabel = document.getElementById("showcase-node-label");
+  const metricLabel = document.getElementById("showcase-metric");
+
+  const meta = [
+    { node: "CLIENT → SITE → WHATSAPP", metric: "3–7 Day Turnaround" },
+    { node: "DOMAIN → DNS → CLOUD", metric: "99.9% Uptime Setup" },
+    { node: "MONITOR → UPDATE → GROW", metric: "From R250 / month" },
+  ];
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = Number(btn.getAttribute("data-tab-btn"));
+
+      buttons.forEach((b, i) => {
+        if (i === target) {
+          b.classList.remove(
+            "bg-white/5",
+            "text-slate-300",
+            "hover:bg-white/15",
+          );
+          b.classList.add("bg-cyanbrand-bright", "text-navy");
+        } else {
+          b.classList.remove("bg-cyanbrand-bright", "text-navy");
+          b.classList.add("bg-white/5", "text-slate-300", "hover:bg-white/15");
+        }
+      });
+
+      panels.forEach((p, i) => {
+        p.classList.toggle("hidden", i !== target);
+      });
+
+      if (nodeLabel && metricLabel && meta[target]) {
+        nodeLabel.textContent = meta[target].node;
+        metricLabel.textContent = meta[target].metric;
+      }
+    });
+  });
+</script>
