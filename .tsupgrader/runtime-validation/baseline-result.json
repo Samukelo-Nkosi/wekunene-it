@@ -1,0 +1,114 @@
+{
+  "planHash": "04939d73e641d0c48ea43d0e2293759ec0a0044c615c937f9ec76243583de70b",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-12-17T20:39:33.4791603Z",
+  "retryCount": 0,
+  "resetBaseline": true,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 42045,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "astro-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E wekunene-it@1.0.0 build\r\n\u003E astro build\r\n\r\n22:39:18 [types] Generated 181ms\r\n22:39:18 [build] output: \u0022static\u0022\r\n22:39:18 [build] directory: C:\\Users\\SK Nkosi\\Desktop\\wekunene-it\\dist\\\r\n22:39:18 [build] Collecting build info...\r\n22:39:18 [build] \u2713 Completed in 374ms.\r\n22:39:18 [build] Building static entrypoints...\r\n22:39:21 [vite] \u001B[32m\u2713 built in 2.73s\u001B[39m\r\n22:39:21 [build] \u2713 Completed in 2.79s.\r\n\r\n building client (vite) \r\n22:39:21 [vite] transforming...\r\n22:39:21 [vite] \u001B[32m\u2713\u001B[39m 6 modules transformed.\r\n22:39:21 [vite] rendering chunks...\r\n22:39:21 [vite] computing gzip size...\r\n22:39:21 [vite] \u001B[2mdist/\u001B[22m\u001B[36m_astro/hoisted.2SRpXLO1.js  \u001B[39m\u001B[1m\u001B[2m0.39 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 0.21 kB\u001B[22m\r\n22:39:21 [vite] \u001B[2mdist/\u001B[22m\u001B[36m_astro/hoisted.D-zM0mFW.js  \u001B[39m\u001B[1m\u001B[2m0.68 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 0.32 kB\u001B[22m\r\n22:39:21 [vite] \u001B[2mdist/\u001B[22m\u001B[36m_astro/hoisted.Di0IRKEm.js  \u001B[39m\u001B[1m\u001B[2m0.90 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 0.51 kB\u001B[22m\r\n22:39:21 [vite] \u001B[32m\u2713 built in 46ms\u001B[39m\r\n\r\n generating static routes \r\n22:39:21 \u25B6 src/pages/about.astro\r\n22:39:21   \u2514\u2500 /about/index.html (\u002B13ms)\r\n22:39:21 \u25B6 src/pages/index.astro\r\n22:39:21   \u2514\u2500 /index.html (\u002B8ms)\r\n22:39:21 \u25B6 src/pages/pricing.astro\r\n22:39:21   \u2514\u2500 /pricing/index.html (\u002B5ms)\r\n22:39:21 \u25B6 src/pages/processes.astro\r\n22:39:21   \u2514\u2500 /processes/index.html (\u002B4ms)\r\n22:39:21 \u25B6 src/pages/projects.astro\r\n22:39:21   \u2514\u2500 /projects/index.html (\u002B10ms)\r\n22:39:21 \u25B6 src/pages/services.astro\r\n22:39:21   \u2514\u2500 /services/index.html (\u002B35ms)\r\n22:39:21 \u2713 Completed in 117ms.\r\n\r\n22:39:21 [build] 6 page(s) built in 3.39s\r\n22:39:21 [build] Complete!\r\n",
+        "durationMs": 9819
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E wekunene-it@1.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mC:/Users/SK Nkosi/Desktop/wekunene-it\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m tests/site-output.test.js \u001B[2m(\u001B[22m\u001B[2m2 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 4\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m1 passed\u001B[39m\u001B[22m\u001B[90m (1)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m2 passed\u001B[39m\u001B[22m\u001B[90m (2)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 22:39:23\r\n\u001B[2m   Duration \u001B[22m 699ms\u001B[2m (transform 31ms, setup 0ms, collect 34ms, tests 4ms, environment 0ms, prepare 228ms)\u001B[22m\r\n\r\n",
+        "durationMs": 2974,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "homepage-responds-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en-ZA\u0022\u003E \u003Chead\u003E\u003Cmeta charset=\u0022UTF-8\u0022\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Wekunene IT helps South African small businesses and communities turn everyday challenges into clear, reliable digital systems.\u0022\u003E\u003Clink rel=\u0022icon\u0022 type=\u0022image/png\u0022 href=\u0022/logo.png\u0022\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin\u003E\u003Clink href=\u0022https://fonts.googleapis.com/css2?family=Plus\u002BJakarta\u002BSans:wght@400;500;600;700;800\u0026display=swap\u0022 rel=\u0022stylesheet\u0022\u003E\u003Ctitle\u003EWekunene IT | Practical Digital Solutions \u00B7 South Africa\u003C/title\u003E\u003Cstyle data-vite-dev-id=\u0022C:/Users/SK Nkosi/Desktop/wekunene-it/node_modules/@astrojs/tailwind/base.css\u0022\u003E*, ::before, ::after {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}\n\n::backdrop {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}/*\n! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com\n*//*\n1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)\n2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)\n*/\n\n*,\n::before,\n::after {\n  box-sizing: border-box; /* 1 */\n  border-width: 0; /* 2 */\n  border-style: solid; /* 2 */\n  border-color: #e5e7eb; /* 2 */\n}\n\n::before,\n::after {\n  --tw-content: \u0027\u0027;\n}\n\n/*\n1. Use a consistent sensible line-height in all browsers.\n2. Prevent adjustments of font size after orientation changes in iOS.\n3. Use a more readable tab s\n\u2026[truncated]",
+        "durationMs": 8941
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "install",
+          "--no-package-lock"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "astro-production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "homepage-responds-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4321"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

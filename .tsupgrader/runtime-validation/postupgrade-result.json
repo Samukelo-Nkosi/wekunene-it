@@ -1,0 +1,114 @@
+{
+  "planHash": "04939d73e641d0c48ea43d0e2293759ec0a0044c615c937f9ec76243583de70b",
+  "phase": "postupgrade",
+  "recordedAtUtc": "2026-12-17T21:05:44.8064157Z",
+  "retryCount": 4,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 19980,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "astro-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E wekunene-it@1.0.0 build\r\n\u003E astro build\r\n\r\n\u001B[2m23:05:30\u001B[22m \u001B[34m[vite]\u001B[39m Re-optimizing dependencies because vite config has changed\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[content]\u001B[39m Syncing content\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[content]\u001B[39m Synced content\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[types]\u001B[39m Generated \u001B[2m366ms\u001B[22m\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m output: \u001B[34m\u0022static\u0022\u001B[39m\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m mode: \u001B[34m\u0022static\u0022\u001B[39m\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m directory: \u001B[34mC:\\Users\\SK Nkosi\\Desktop\\wekunene-it\\dist\\\u001B[39m\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m Collecting build info...\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m \u001B[32m\u2713 Completed in 531ms.\u001B[39m\r\n\u001B[2m23:05:31\u001B[22m \u001B[34m[build]\u001B[39m Building static entrypoints...\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[vite]\u001B[39m \u001B[32m\u2713 built in 2.48s\u001B[39m\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[build]\u001B[39m \u001B[32m\u2713 Completed in 2.52s.\u001B[39m\r\n\r\n\u001B[42m\u001B[30m building client (vite) \u001B[39m\u001B[49m\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[vite]\u001B[39m transforming...\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[vite]\u001B[39m \u001B[32m\u2713\u001B[39m 3 modules transformed.\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[vite]\u001B[39m rendering chunks...\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[vite]\u001B[39m \u001B[32m\u2713 built in 39ms\u001B[39m\r\n\r\n\u001B[42m\u001B[30m generating static routes \u001B[39m\u001B[49m\r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/about.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/about/index.html\u001B[22m \u001B[2m(\u002B8ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/index.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/index.html\u001B[22m \u001B[2m(\u002B4ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/pricing.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/pricing/index.html\u001B[22m \u001B[2m(\u002B4ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/processes.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/processes/index.html\u001B[22m \u001B[2m(\u002B4ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/projects.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/projects/index.html\u001B[22m \u001B[2m(\u002B3ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u25B6\u001B[39m src/pages/services.astro\r\n\u001B[2m23:05:33\u001B[22m   \u001B[34m\u2514\u2500\u001B[39m \u001B[2m/services/index.html\u001B[22m \u001B[2m(\u002B6ms)\u001B[22m \r\n\u001B[2m23:05:33\u001B[22m \u001B[32m\u2713 Completed in 69ms.\r\n\u001B[39m\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[build]\u001B[39m 6 page(s) built in \u001B[1m3.20s\u001B[22m\r\n\u001B[2m23:05:33\u001B[22m \u001B[34m[build]\u001B[39m \u001B[1mComplete!\u001B[22m\r\n",
+        "durationMs": 8558
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E wekunene-it@1.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mC:/Users/SK Nkosi/Desktop/wekunene-it\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m tests/site-output.test.js \u001B[2m(\u001B[22m\u001B[2m2 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 6\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m1 passed\u001B[39m\u001B[22m\u001B[90m (1)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m2 passed\u001B[39m\u001B[22m\u001B[90m (2)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 23:05:36\r\n\u001B[2m   Duration \u001B[22m 641ms\u001B[2m (transform 29ms, setup 0ms, collect 33ms, tests 6ms, environment 0ms, prepare 190ms)\u001B[22m\r\n\r\n",
+        "durationMs": 3063,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "homepage-responds-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en-ZA\u0022\u003E \u003Chead\u003E\u003Cmeta charset=\u0022UTF-8\u0022\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Wekunene IT helps South African small businesses and communities turn everyday challenges into clear, reliable digital systems.\u0022\u003E\u003Clink rel=\u0022icon\u0022 type=\u0022image/png\u0022 href=\u0022/logo.png\u0022\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022\u003E\u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin\u003E\u003Clink href=\u0022https://fonts.googleapis.com/css2?family=Plus\u002BJakarta\u002BSans:wght@400;500;600;700;800\u0026display=swap\u0022 rel=\u0022stylesheet\u0022\u003E\u003Ctitle\u003EWekunene IT | Practical Digital Solutions \u00B7 South Africa\u003C/title\u003E\u003Cstyle data-vite-dev-id=\u0022C:/Users/SK Nkosi/Desktop/wekunene-it/node_modules/@astrojs/tailwind/base.css\u0022\u003E*, ::before, ::after {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}\n\n::backdrop {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}/*\n! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com\n*//*\n1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)\n2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)\n*/\n\n*,\n::before,\n::after {\n  box-sizing: border-box; /* 1 */\n  border-width: 0; /* 2 */\n  border-style: solid; /* 2 */\n  border-color: #e5e7eb; /* 2 */\n}\n\n::before,\n::after {\n  --tw-content: \u0027\u0027;\n}\n\n/*\n1. Use a consistent sensible line-height in all browsers.\n2. Prevent adjustments of font size after orientation changes in iOS.\n3. Use a more readable tab s\n\u2026[truncated]",
+        "durationMs": 7798
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "install",
+          "--no-package-lock"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "astro-production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "homepage-responds-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4321"
+        ],
+        "cwd": "C:\\Users\\SK Nkosi\\Desktop\\wekunene-it",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
