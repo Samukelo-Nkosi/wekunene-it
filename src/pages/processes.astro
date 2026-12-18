@@ -40,11 +40,11 @@ const steps = [
 ---
 
 <Layout
-  title="Our Process | Wekunene IT — How We Work"
+  title="Our Process | Wekunene IT"
   description="Discover Wekunene IT's simple 4-step workflow from your first WhatsApp chat to launching a fast, reliable business website."
 >
   <!-- Header -->
-  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+  <section class="bg-light-grid bg-grid-md border-b border-charcoal/10 py-16 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-4">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
@@ -64,11 +64,11 @@ const steps = [
   <!-- Step-by-Step Visual Timeline -->
   <section class="py-16 sm:py-24">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative space-y-10 before:hidden md:before:block before:absolute before:left-8 before:top-4 before:bottom-4 before:w-0.5 before:bg-charcoal/15">
+      <div class="relative space-y-6 before:absolute before:bottom-4 before:left-7 before:top-7 before:w-px before:bg-gradient-to-b before:from-cyanbrand/70 before:to-charcoal/10 md:space-y-8 md:before:left-8">
         {steps.map((item) => (
           <div class="relative flex flex-col md:flex-row gap-6 md:gap-10 items-start">
             <!-- Number Badge -->
-            <div class="relative z-10 w-16 h-16 rounded-2xl bg-navy text-white border-4 border-cream shadow-md flex flex-col items-center justify-center flex-shrink-0">
+            <div class="relative z-10 flex h-14 w-14 flex-shrink-0 flex-col items-center justify-center rounded-2xl border-4 border-cream bg-navy text-white shadow-[0_8px_24px_rgba(11,30,40,0.2)] md:h-16 md:w-16">
               <span class="text-[10px] font-bold tracking-widest text-cyanbrand-bright">
                 STEP
               </span>
@@ -78,7 +78,7 @@ const steps = [
             </div>
 
             <!-- Content Card -->
-            <div class="flex-grow bg-white rounded-3xl p-7 sm:p-9 border border-charcoal/10 shadow-sm space-y-4">
+            <article class="surface-card flex-grow space-y-4 rounded-[1.4rem] p-5 sm:p-7 lg:p-8">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <h2 class="text-2xl font-extrabold text-charcoal">
                   {item.step}. {item.title}
@@ -96,7 +96,7 @@ const steps = [
                 <span class="font-extrabold text-accent">Outcome:</span>
                 <span class="text-charcoal/90 font-medium">{item.outcome}</span>
               </div>
-            </div>
+            </article>
           </div>
         ))}
       </div>

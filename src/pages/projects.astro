@@ -62,11 +62,11 @@ const projects = [
 ---
 
 <Layout
-  title="Projects | Wekunene IT — Practical Digital Builds"
+  title="Projects | Wekunene IT"
   description="Explore sample websites, community platforms, and business systems built by Wekunene IT for South African enterprises."
 >
   <!-- Header -->
-  <section class="bg-light-grid bg-grid-md py-16 sm:py-20 border-b border-charcoal/10">
+  <section class="bg-light-grid bg-grid-md border-b border-charcoal/10 py-16 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-4">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-charcoal/15 text-xs font-extrabold tracking-widest uppercase text-cyanbrand">
@@ -84,7 +84,7 @@ const projects = [
 
       <!-- Category Filter Buttons -->
       <div
-        class="mt-10 flex flex-wrap gap-2.5"
+        class="mt-10 flex flex-wrap gap-2"
         role="group"
         aria-label="Filter projects"
       >
@@ -92,12 +92,9 @@ const projects = [
           <button
             type="button"
             data-filter={cat}
-            class:list={[
-              "px-5 py-2.5 rounded-xl text-sm font-bold transition-all",
-              idx === 0
-                ? "bg-navy text-white shadow-sm"
-                : "bg-white text-charcoal border border-charcoal/15 hover:border-charcoal",
-            ]}
+            aria-pressed={idx === 0 ? "true" : "false"}
+            aria-controls="projects-grid"
+            class={`rounded-full px-5 py-2.5 text-sm font-bold transition-all focus-visible:outline-offset-2 ${idx === 0 ? "bg-navy text-white shadow-sm" : "bg-white text-charcoal border border-charcoal/15 hover:border-charcoal"}`}
           >
             {cat}
           </button>
@@ -107,27 +104,31 @@ const projects = [
   </section>
 
   <!-- Projects Grid -->
-  <section class="py-16 sm:py-20">
+  <section class="py-14 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div
+        id="projects-grid"
+        class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:gap-7"
+        aria-live="polite"
+      >
         {projects.map((project) => (
           <article
             data-project-card
             data-category={project.category}
-            class="bg-white rounded-3xl border border-charcoal/10 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between"
+            class="card-lift flex flex-col justify-between overflow-hidden rounded-[1.5rem] border border-charcoal/10 bg-white shadow-sm"
           >
             <div>
               <!-- Top Blueprint Banner -->
-              <div class="blueprint-surface px-7 py-6 text-white flex items-center justify-between border-b border-white/10">
+              <div class="blueprint-surface flex items-center justify-between border-b border-white/10 px-6 py-5 text-white sm:px-7">
                 <span class="text-xs font-bold tracking-widest uppercase text-cyanbrand-bright">
                   {project.category}
                 </span>
                 <span class="text-xs font-mono text-slate-400">
-                  WEKUNENE BUILD
+                  WEKUNENE BUILT
                 </span>
               </div>
 
-              <div class="p-8 space-y-5">
+              <div class="space-y-5 p-6 sm:p-8">
                 <h2 class="text-2xl font-extrabold text-charcoal">
                   {project.title}
                 </h2>
@@ -180,42 +181,35 @@ const projects = [
 </Layout>
 
 <script>
-  const filterBtns = document.querySelectorAll("[data-filter]");
-  const cards = document.querySelectorAll("[data-project-card]");
+  const filterBtns = Array.from(
+    document.querySelectorAll<HTMLButtonElement>("[data-filter]"),
+  );
+  const cards = Array.from(
+    document.querySelectorAll<HTMLElement>("[data-project-card]"),
+  );
 
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const selected = btn.getAttribute("data-filter");
+  filterBtns.forEach((button) => {
+    button.addEventListener("click", () => {
+      const selected = button.getAttribute("data-filter");
 
-      filterBtns.forEach((b) => {
-        if (b === btn) {
-          b.classList.remove(
-            "bg-white",
-            "text-charcoal",
-            "border",
-            "border-charcoal/15",
-            "hover:border-charcoal",
-          );
-          b.classList.add("bg-navy", "text-white", "shadow-sm");
-        } else {
-          b.classList.remove("bg-navy", "text-white", "shadow-sm");
-          b.classList.add(
-            "bg-white",
-            "text-charcoal",
-            "border",
-            "border-charcoal/15",
-            "hover:border-charcoal",
-          );
-        }
+      filterBtns.forEach((filterButton) => {
+        const isSelected = filterButton === button;
+        filterButton.setAttribute("aria-pressed", String(isSelected));
+        filterButton.classList.toggle("bg-navy", isSelected);
+        filterButton.classList.toggle("text-white", isSelected);
+        filterButton.classList.toggle("shadow-sm", isSelected);
+        filterButton.classList.toggle("bg-white", !isSelected);
+        filterButton.classList.toggle("text-charcoal", !isSelected);
+        filterButton.classList.toggle("border", !isSelected);
+        filterButton.classList.toggle("border-charcoal/15", !isSelected);
+        filterButton.classList.toggle("hover:border-charcoal", !isSelected);
       });
 
       cards.forEach((card) => {
-        const cat = card.getAttribute("data-category");
-        if (selected === "All" || cat === selected) {
-          card.classList.remove("hidden");
-        } else {
-          card.classList.add("hidden");
-        }
+        const visible =
+          selected === "All" || card.getAttribute("data-category") === selected;
+        card.classList.toggle("hidden", !visible);
+        card.setAttribute("aria-hidden", String(!visible));
       });
     });
   });

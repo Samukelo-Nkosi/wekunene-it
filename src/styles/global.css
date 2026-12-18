@@ -2,24 +2,221 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light;
+  --surface: #F7F5EE;
+  --ink: #182226;
+  --navy: #0B1E28;
+  --navy-raised: #111827;
+  --cyan: #0084B4;
+  --cyan-bright: #00A8E8;
+  --orange: #F97316;
+  --hairline: rgba(24, 34, 38, 0.12);
+  --content-width: 80rem;
+}
+
 @layer base {
   html {
-    background-color: #F7F5EE;
-    color: #182226;
+    background-color: var(--surface);
+    color: var(--ink);
     font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
 
   body {
     @apply bg-cream text-charcoal antialiased selection:bg-cyanbrand selection:text-white;
+    min-width: 320px;
+    line-height: 1.55;
+    position: relative;
+    isolation: isolate;
+    background-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea,
+  summary {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  form input:not([type="hidden"]):not([type="checkbox"]),
+  form select,
+  form textarea {
+    transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  }
+
+  form input:not([type="hidden"]):focus,
+  form select:focus,
+  form textarea:focus {
+    border-color: var(--cyan-bright);
+    box-shadow: 0 0 0 3px rgba(0, 168, 232, 0.18);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--cyan-bright);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--cyan);
+    color: white;
   }
 }
 
-.blueprint-surface {
-  background-color: #0B1E28;
+.bg-light-grid {
+  background-color: rgba(247, 245, 238, 0.94);
   background-image:
-    radial-gradient(circle at 80% 20%, rgba(0, 168, 232, 0.14), transparent 55%),
-    linear-gradient(to right, rgba(0, 168, 232, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 168, 232, 0.08) 1px, transparent 1px);
-  background-size: 100% 100%, 32px 32px, 32px 32px;
+    radial-gradient(ellipse at 82% 18%, rgba(0, 168, 232, 0.09), transparent 36%),
+    linear-gradient(rgba(24, 34, 38, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(24, 34, 38, 0.045) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
+  animation: light-grid-drift 72s linear infinite;
+}
+
+.site-wallpaper {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--surface);
+}
+
+.site-wallpaper::before,
+.site-wallpaper::after {
+  position: absolute;
+  inset: -4%;
+  content: "";
+  pointer-events: none;
+}
+
+.site-wallpaper::before {
+  background-image:
+    radial-gradient(ellipse at 82% 18%, rgba(0, 168, 232, 0.09), transparent 34%),
+    radial-gradient(ellipse at 8% 82%, rgba(249, 115, 22, 0.045), transparent 30%),
+    linear-gradient(rgba(24, 34, 38, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(24, 34, 38, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+  animation: wallpaper-drift 48s ease-in-out infinite alternate;
+}
+
+.site-wallpaper::after {
+  inset: 0;
+  background-image: url("/logo.png"), url("/logo-light.png");
+  background-position: right 4vw top 13vh, left 2vw bottom 8vh;
+  background-repeat: no-repeat;
+  background-size: min(30vw, 340px), min(24vw, 260px);
+  opacity: 0.12;
+  animation: wallpaper-mark-float 34s ease-in-out infinite alternate;
+}
+
+.blueprint-surface {
+  isolation: isolate;
+  position: relative;
+  background-color: var(--navy);
+  background-image:
+    radial-gradient(ellipse at 92% 8%, rgba(0, 168, 232, 0.2), transparent 38%),
+    radial-gradient(ellipse at 0% 100%, rgba(249, 115, 22, 0.08), transparent 34%),
+    linear-gradient(to right, rgba(0, 168, 232, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 168, 232, 0.075) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.blueprint-surface::before {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  right: 0;
+  width: min(45vw, 22rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: url("/dark-logo.png") center / cover no-repeat;
+  content: "";
+  opacity: 0.035;
+  transform: translateY(-50%);
+  -webkit-mask-image: radial-gradient(ellipse, #000 26%, transparent 72%);
+  mask-image: radial-gradient(ellipse, #000 26%, transparent 72%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.surface-card {
+  border: 1px solid var(--hairline);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 40px rgba(24, 34, 38, 0.055);
+}
+
+.card-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 48px rgba(24, 34, 38, 0.12);
+}
+
+.faq-answer {
+  animation: answer-reveal 180ms ease-out both;
+}
+
+.page-divider {
+  border-color: var(--hairline);
+}
+
+@keyframes answer-reveal {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes wallpaper-drift {
+  from { transform: translate3d(-0.5%, -0.5%, 0); }
+  to { transform: translate3d(0.5%, 0.5%, 0); }
+}
+
+@keyframes wallpaper-mark-float {
+  from { transform: translate3d(0, -8px, 0); }
+  to { transform: translate3d(0, 8px, 0); }
+}
+
+@keyframes light-grid-drift {
+  from { background-position: 0 0, 0 0, 0 0; }
+  to { background-position: 0 0, 40px 40px, 40px 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .site-wallpaper::before,
+  .site-wallpaper::after {
+    animation: none !important;
+  }
+
+  .bg-light-grid {
+    animation: none !important;
+  }
+}
+
+@media (hover: none) {
+  .card-lift:hover {
+    transform: none;
+  }
 }

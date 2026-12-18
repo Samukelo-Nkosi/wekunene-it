@@ -20,6 +20,10 @@ const {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#F7F5EE" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
     <link rel="icon" type="image/png" href="/logo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,9 +33,16 @@ const {
     />
     <title>{title}</title>
   </head>
-  <body class="min-h-screen flex flex-col bg-cream text-charcoal">
+  <body class="min-h-screen flex flex-col text-charcoal">
+    <div class="site-wallpaper" aria-hidden="true"></div>
+    <a
+      class="sr-only fixed left-4 top-4 z-[100] rounded-lg bg-white px-4 py-3 font-bold text-charcoal shadow-lg focus:not-sr-only"
+      href="#main-content"
+    >
+      Skip to main content
+    </a>
     <Navbar />
-    <main class="flex-grow">
+    <main id="main-content" class="flex-grow focus:outline-none" tabindex="-1">
       <slot />
     </main>
     <Footer />
